@@ -1,5 +1,10 @@
 # Roboflow Web App Demo
 
+**Live Demo**
+
+You can try the web app live here:
+https://sahana39966.github.io/roboflow-demo/
+
  **Overview**
 This project demonstrates how to integrate a custom-trained **Roboflow object detection model** into a web application. The web app allows users to upload images and see object detection predictions in real-time directly in their browser.
 
@@ -43,10 +48,6 @@ The project showcases skills in **computer vision**, **web development**, and **
 6. **User Interaction**: Allows end-users to test predictions on custom images.  
 ---
 
-**Live Demo**
-
-You can try the web app live here:
-https://sahana39966.github.io/roboflow-demo/
 
 ## Screenshots
 the way it appears in demo link after uploading an image
