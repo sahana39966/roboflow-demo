@@ -11,7 +11,7 @@ This project demonstrates how to integrate a custom-trained **Roboflow object de
 The project showcases skills in **computer vision**, **web development**, and **machine learning deployment**.
 ---
 - **Dataset**: 1,132 labeled images uploaded and annotated in Roboflow.  
-- **Train/Test/Validation Split**: 43% training, 29% validation, 129% testing.  
+- **Train/Test/Validation Split**: 43% training, 29% validation, 29% testing.  
 - **Performance Metrics**:  
   - **Precision**: 92%  
   - **Recall**: 89%  
