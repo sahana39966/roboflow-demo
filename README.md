@@ -60,7 +60,6 @@ https://drive.google.com/file/d/1K_cgrLuLdSoaCdtDjq380EARdUgtVWr8/view?usp=shari
 **Project Details**
 
 This project demonstrates practical deployment of machine learning models for real-world applications. It integrates a trained Roboflow object detection model into a web interface, showing the end-to-end process from dataset to live demo.
-
 It highlights:
 Understanding of computer vision pipelines.
 Ability to deploy models in the browser.
